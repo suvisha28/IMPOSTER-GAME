@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Imposter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🕵️ Imposter Game</h1>
+
+    <div id="setup">
+        <label>Number of Players (3–6)</label>
+        <input type="number" id="playerCount" min="3" max="6">
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game" class="hidden">
+        <p id="roleText"></p>
+        <button onclick="nextPlayer()">Next Player</button>
+    </div>
+
+    <div id="voting" class="hidden">
+        <h2>Vote the Imposter</h2>
+        <div id="voteButtons"></div>
+    </div>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
